@@ -9,7 +9,6 @@ A collection of classic games implemented in Python.
 ## How to Run
 To play any game, use these commands in PowerShell or Command Prompt:
 ```
-cd C:\Users\Admin\Desktop\projects\Games
 python "Rock Paper Scissors.py"
 ```
 or
